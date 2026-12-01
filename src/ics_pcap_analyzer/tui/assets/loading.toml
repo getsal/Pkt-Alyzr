@@ -1,0 +1,36 @@
+# Loading animation settings (format: docs/tui_assets.md).
+
+# "random": pick one of `candidates` for every analysis.
+# "robot" / "barcode" / "balloon" / "train": always that one.
+# "scroll": one picture (loading/<file>) travels across the screen.
+# "frames": loading/frame_*.txt are played in file name order.
+mode = "random"
+candidates = ["robot", "barcode", "balloon", "train"]
+
+# --- mode = "scroll"
+file = "train.txt"     # file name inside loading/
+direction = "left"     # "left": enters at the right edge, leaves at the left; or "right"
+speed = 24             # columns per second (1 - 200)
+
+# --- mode = "frames"
+fps = 6                # frames per second (0.5 - 30)
+
+# --- "scroll" and "frames"
+loop = true            # false: stop after one pass / on the last frame
+
+# --- animated pictures: art file in loading/ and ticks per second (0.5 - 30)
+[robot]
+file = "robot.txt"
+fps = 6
+
+[barcode]
+file = "barcode.txt"
+fps = 10
+
+[balloon]
+file = "balloon.txt"
+fps = 8
+
+[train]
+file = "train_small.txt"
+fps = 12

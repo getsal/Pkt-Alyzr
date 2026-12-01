@@ -1,0 +1,5 @@
+# Title colours (format: docs/tui_assets.md).
+# Values are Rich styles: a colour name ("bright_cyan"), "#00d7ff", "bold cyan", "dim", ...
+
+text = "bold bright_cyan"   # the "#" characters (the body of the letters)
+frame = "grey37"            # everything else: : . ' / and so on

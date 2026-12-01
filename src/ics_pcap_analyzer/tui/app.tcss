@@ -1,0 +1,33 @@
+#app-header { height: 1; width: 100%; text-align: center; background: $primary; color: $foreground; }
+#width-warning { height: 1; background: $warning; color: $background; text-style: bold; }
+
+#title-row { height: auto; align-horizontal: center; margin-bottom: 1; }
+#pickers { height: 1fr; }
+#tree-box { width: 3fr; border: round $primary; }
+#recent-box { width: 2fr; border: round $primary; }
+#pickers Label { padding: 0 1; text-style: bold; }
+#recent { height: 1fr; border: none; }
+#start-error { height: auto; min-height: 1; padding: 0 1; }
+
+#loading-box { height: auto; padding: 1 2 0 2; }
+#loading-file, #loading-stage, #loading-stats { height: auto; margin-bottom: 1; }
+#loading-bar { margin-bottom: 1; }
+#animation-row { height: 1fr; align-horizontal: center; }
+
+#legend { height: 1; padding: 0 1; }
+#results { height: 1fr; }
+#tabs { width: 2fr; }
+#detail { width: 1fr; border-left: solid $primary; padding: 0 1; }
+#detail:focus { border-left: thick $accent; }
+TabPane { padding: 0; }
+Tab { padding: 0 0 0 1; }
+TabbedContent ContentSwitcher { height: 1fr; }
+ReportTable, TabPane { height: 1fr; }
+ReportTable DataTable { height: 1fr; }
+.table-status { height: auto; padding: 0 1; }
+
+HelpScreen, ExportScreen { align: center middle; }
+#dialog { width: 80; max-width: 95%; height: auto; max-height: 95%; border: thick $primary; background: $surface; padding: 1 2; }
+#export-error { height: auto; min-height: 1; }
+#buttons { height: auto; }
+#buttons Button { margin-right: 2; }

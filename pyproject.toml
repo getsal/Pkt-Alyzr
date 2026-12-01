@@ -1,0 +1,42 @@
+[project]
+name = "pktalyzr"
+version = "0.1.0"
+description = "Packet capture analyzer with ICS/OT protocol awareness"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "getsal" }]
+requires-python = ">=3.12"
+dependencies = [
+    "scapy>=2.8.0",
+    "textual>=1.0",
+]
+
+[project.scripts]
+pkt-alz = "ics_pcap_analyzer:main"
+# compatibility aliases of pkt-alz
+pktalyzr = "ics_pcap_analyzer:main"
+ot-skop = "ics_pcap_analyzer:main"
+ics-pcap = "ics_pcap_analyzer:main"
+
+# uv_build packages every file under src/ics_pcap_analyzer/, which includes the non-Python
+# package data: data/oui.tsv, tui/app.tcss and tui/assets/ (title.txt, loading/, loading.toml).
+# tests/test_tui.py::test_package_data_is_in_wheel guards this.
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "ics_pcap_analyzer"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
