@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="img/logo.png" alt="Pkt-Alyzr logo" width="240" />
+  <img src="img/logo.png" alt="Pkt-Alyzr logo" width="480" />
   <h1>Pkt-Alyzr</h1>
   <p><strong>Evidence-based packet analysis for IT and ICS/OT networks.</strong></p>
   <p>Inspect traffic. Discover devices. Understand networks.</p>
